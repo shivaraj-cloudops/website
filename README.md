@@ -16,7 +16,7 @@ Retains a specific previous portfolio iteration for historical comparison.
 
 ## Getting started
 
-Visit the [current portfolio source](https://github.com/shivarajknr1997-hub/final) instead for ongoing development.
+Visit the [current portfolio source](https://github.com/shivaraj-cloudops/final) instead for ongoing development.
 
 ## Status & limitations
 
@@ -24,4 +24,4 @@ Package contents and SEO behavior were not independently validated.
 
 ---
 
-[Repository directory and engineering profile](https://github.com/shivarajknr1997-hub)
+[Repository directory and engineering profile](https://github.com/shivaraj-cloudops)
